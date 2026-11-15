@@ -202,6 +202,9 @@
 | D14 | TRFF 프레임 신설 | **Translation-Reception Factor Framework** (3차원 매트릭스, 후속 연구 발판) | 2026-09-03 | docs/24 (신규) |
 | D15 | Lotman 5단계 문화 상호작용 모델 | **논문의 시간적 서사 축**으로 채택 (Ch 2.3.3 + Ch 6.9 + Ch 8) | 2026-09-12 | refs/semiotics/lotman_cultural_interaction.md |
 | D16 | Chesterman 4접근법 명시 | **본 논문 = 텍스트적 + 문화적 접근 조합** (Chesterman 자신 권장) | 2026-09-12 | refs/semiotics/chesterman_2005_approaches.md |
+| **D17** | **논문 구조 5장으로 통합** | 기존 8장(4·5·6·7+8) → **5장**(서-이론-방법-**분석결과**-결론). Ch 4·5·6·7 → 신 Ch 4의 4.1~4.4 | 2026-11-15 | docs/20 v2.0, docs/26 |
+| **D18** | **양적 → 질적 중심 전환** | N 부족·χ² 유의성 부재로 통계 신뢰도 낮음. **주제 분석(Braun & Clarke)** 주 도구, 양적은 "탐색적 스크리닝" 보조 | 2026-11-15 | docs/26 |
+| **D19** | **MNI 지수 재명명** | "MNI" 즉석 명명 철회. 논문 서술 시 **"월경·내재 어휘 상대 출현 비율"**로 서술 (옵션 A 채택) | 2026-11-15 | docs/26 |
 
 ### D1: 한국 baseline = 해석적 참조
 
