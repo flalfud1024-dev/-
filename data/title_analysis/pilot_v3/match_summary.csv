@@ -1,0 +1,4 @@
+group,N_reviews,N_sentences,rebel_inst,rebel_pers,rebel_total,choice,path,ideo_axis,pct_rebel_inst,pct_rebel_pers,pct_rebel_total,pct_choice,pct_path,ratio_ideo
+2013 (전체 10),10,124,5,3,8,7,12,5,0.0403,0.0242,0.0645,0.0565,0.0968,0.4167
+2021 매칭 전 (430),430,3265,79,157,236,309,232,113,0.0242,0.0481,0.0723,0.0946,0.0711,0.2678
+2021 매칭 후 (30),30,319,4,13,17,20,17,11,0.0125,0.0408,0.0533,0.0627,0.0533,0.3548
