@@ -55,3 +55,6 @@ ENV/
 
 # === Selenium 드라이버 캐시 ===
 .wdm/
+
+# === 재생성 가능한 pickle 파일 ===
+*.pkl
