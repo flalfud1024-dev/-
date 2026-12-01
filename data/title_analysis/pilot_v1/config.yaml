@@ -1,0 +1,41 @@
+# 파일럿 분석 Config v1.0
+# 2013 素食主义者 vs 2021 素食者
+# 작성: 2026-12-02 사용자 프로토콜 반영
+
+version: v1.0
+seed: 42
+
+# 영혜 주변 창 크기
+window_chars: 20
+
+# 리뷰 최소 길이 (문자 수)
+min_length_jang: 200
+min_length_dan: 0
+
+# 노벨상 분리
+nobel_cutoff: '2024-10-10'
+
+# 기간 정렬
+period_A:
+  description: "달력 기간 일치 — 두 판본 모두 2021-01-01 ~ 2024-10-09"
+  start: '2021-01-01'
+  end: '2024-10-09'
+
+period_B:
+  description: "출간 후 경과 기간 일치 — 2021판 출간~Nobel 전(약 45개월)과 같은 기간을 2013판에도 적용"
+  2013_start: '2013-10-01'  # 중경판 추정 출간
+  2013_end:   '2017-06-30'  # 45개월
+  2021_start: '2021-01-01'
+  2021_end:   '2024-10-09'
+  mark:
+    - date: '2016-05-16'
+      note: '부커 국제상 수상 발표 — 2013판 기간에 포함됨'
+
+# 어휘 사전 버전 고정
+vocab_version: v1.0
+
+# 부트스트랩
+n_bootstrap: 1000
+
+# 산출 디렉토리
+output_dir: /home/user/-/data/title_analysis/pilot_v1
