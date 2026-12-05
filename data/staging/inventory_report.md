@@ -122,3 +122,37 @@ other_lang_ko   3
 
 - `to_check.xlsx`의 미확인·충돌 행을 사용자가 검토한 뒤 전처리 단계로 넘어간다.
 - 전처리 단계부터 텍스트 정리, 날짜 필터, 분석 대상 필터링을 적용한다.
+
+
+---
+
+## 10. 사용자 판정 반영 (2026-12-05)
+
+- 00_organize.py가 남긴 **edition 충돌 19건**에 대해 사용자가 **전부 2021**로 판정.
+- 반영 스크립트: `code/stage0_organize/01_resolve_conflicts.py`
+- 판정 로그: `data/staging/user_resolutions.csv`
+
+### 반영 후 판본 × 유형 분포
+```
+type       단평    장평
+edition            
+2013      451    30
+2016      537    88
+2021     1363  2156
+```
+
+### 전체 (외국어 포함) 분포
+```
+type             단평    장평
+edition                  
+2013            451    30
+2016            537    88
+2021           1363  2156
+2023_reprint      0     6
+other_lang_en     0    11
+other_lang_ja     0     2
+other_lang_ko     0     3
+```
+
+- `to_check.xlsx` 는 비워졌다 (충돌 0건, 미확인 0건).
+- 0단계는 완료되었다. 다음 단계는 전처리.
