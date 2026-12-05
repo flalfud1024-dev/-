@@ -1,0 +1,21 @@
+file_pattern,source_column,mapped_to,note
+*_comment_*.xlsx,comment_id,review_id,정수
+*_comment_*.xlsx,username,user_name,문자
+*_comment_*.xlsx,user_url,user_id (추출),people/USER_ID/
+*_comment_*.xlsx,rating,rating,"0-5, 0은 미평점"
+*_comment_*.xlsx,date,"date, date_raw",datetime 변환
+*_comment_*.xlsx,location,(제외),"대부분 nan, 통일 스키마 외"
+*_comment_*.xlsx,content,text_raw,원본 보존
+*_comment_*.xlsx,votes,useful_count,단평 공감수
+*_comment_*.xlsx,source,(제외),"수집 소스, 통일 스키마 외"
+*_review_*.xlsx,review_id,review_id,정수
+*_review_*.xlsx,username,user_name,문자
+*_review_*.xlsx,rating,rating,0-5
+*_review_*.xlsx,date,"date, date_raw",YYYY-MM-DD
+*_review_*.xlsx,title,title,장평 제목
+*_review_*.xlsx,publisher,edition 판정에 사용,publisher nan = 자기 판본
+*_review_*.xlsx,useful,useful_count,유용 수
+*_review_*.xlsx,useless,(제외),통일 스키마 외
+*_review_*.xlsx,replies,(제외),통일 스키마 외
+*_review_*.xlsx,content,text_raw,원본 보존
+*_review_*.xlsx,content_length,(제외),통일 스키마 외
